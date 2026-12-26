@@ -26,11 +26,11 @@ What do you think? Are marketplaces helping or hurting independent clubs? 👇
 
 # With the context
 
-I used Playtomic at my club for three years and it worked. My courts were full. I'd have had a much harder time without it.
+I used Padelplein at my club for three years and it worked. My courts were full. I'd have had a much harder time without it.
 
 Then I wanted to start a members' league.
 
-To do that I needed to email everyone who played regularly. About 300 people. I couldn't. I didn't have their email addresses. Playtomic did.
+To do that I needed to email everyone who played regularly. About 300 people. I couldn't. I didn't have their email addresses. Padelplein did.
 
 That's the deal you make when you join a marketplace. They send you players you wouldn't have found on your own. In return, those players have an account with them, not with you. You get the booking. They get the customer.
 

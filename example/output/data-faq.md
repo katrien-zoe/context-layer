@@ -20,7 +20,7 @@ We're sorry to see you go! At Deuce, we believe your data belongs to you. If you
 
 You take all of it with you. On any plan, you can export your members, their contact details, your bookings and your history as a CSV file. You do it yourself from your account. No support ticket, no waiting, no fee.
 
-This is the reason Deuce exists. If your bookings ran through a marketplace, leaving would mean starting your member list from nothing, because those players have an account with Playtomic, not with you. Here, the list was always yours.
+This is the reason Deuce exists. If your bookings ran through a marketplace, leaving would mean starting your member list from nothing, because those players have an account with Padelplein, not with you. Here, the list was always yours.
 
 ---
 
@@ -34,6 +34,6 @@ The first answer is what any software company says. The second one turns a suppo
 | "our support team will be happy to help you export" | You do it yourself. Full CSV export on any plan, no support ticket. | `business-context.md` → differentiator 1 |
 | "ensure a smooth transition" | Say the specifics, not "smooth". Numbers and facts, not adjectives. | `brand-guidelines.md` → how we write |
 | Never says why any of this matters | This is the whole point of Deuce. Set it against the marketplace. | `business-context.md` → how we're positioned |
-| Could be any SaaS answer | Name Playtomic. Owners know who we mean. | `competitors.md` → Playtomic |
+| Could be any SaaS answer | Name Padelplein. Owners know who we mean. | `competitors.md` → Padelplein |
 
 The line that matters is the last one. A generic answer treats leaving as a support task. The real answer uses the question to say what the club owns with Deuce and would not own with a marketplace. That framing lives in the context, not in the prompt.

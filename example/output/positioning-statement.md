@@ -24,7 +24,7 @@ Ready to take your club to the next level?
 
 Padel clubs have two problems. On Thursday evening, three people want the same court. On Tuesday afternoon, nobody wants any of them.
 
-Most clubs fix this by joining a marketplace like Playtomic. It sends you players, and it fills some of those empty hours. That part works.
+Most clubs fix this by joining a marketplace like Padelplein. It sends you players, and it fills some of those empty hours. That part works.
 
 What you give up is the customer. The player books through their app, so they have an account with the marketplace, not with you. You get the booking. You don't get the email address.
 
@@ -45,7 +45,7 @@ The first version could be about any booking software for any kind of venue. Swa
 | "The complete platform for modern padel clubs" | Banned. If a competitor could put it on their homepage, it isn't ours. | `brand-guidelines.md` → banned words |
 | "Streamline", "effortless", "unlock the full potential" | All banned | `brand-guidelines.md` → banned words |
 | "Scales with you", single club or growing group | We don't sell to chains over 8 locations or clubs under 4 courts | `business-context.md` → anti-ICP |
-| "Unlike traditional marketplaces" | Name Playtomic. Owners know who we mean. | `competitors.md` → profiles |
+| "Unlike traditional marketplaces" | Name Padelplein. Owners know who we mean. | `competitors.md` → profiles |
 | "No hidden fees" | €149 a month. Say the number. | `business-context.md` → differentiator 3 |
 | Describes features | Describe the Tuesday afternoon before the feature that fixes it | `brand-guidelines.md` → how we write |
 | Ends with "take your club to the next level" | Ends by telling new clubs to stay with the competitor | `business-context.md` → anti-ICP |

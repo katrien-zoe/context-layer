@@ -32,7 +32,7 @@ The first hero could sit on top of any booking product for any kind of venue. Sw
 
 | The first version says | The context says | Where |
 |---|---|---|
-| "The complete platform for modern padel clubs" | Banned. If Playtomic could put it on their homepage, it isn't ours. | `brand-guidelines.md` → what we avoid |
+| "The complete platform for modern padel clubs" | Banned. If Padelplein could put it on their homepage, it isn't ours. | `brand-guidelines.md` → what we avoid |
 | "Streamline", "grow your community", "unlock the full potential" | All banned. Don't use "community" as if it's a number. | `brand-guidelines.md` → especially avoid |
 | Leads with the platform | Lead with the club, not the software. Say "we", not "the platform". | `business-context.md` → rules; `brand-guidelines.md` → how we write |
 | "Everything your club needs, all in one place" | Anything a generic booking company could also say | `brand-guidelines.md` → what we avoid |

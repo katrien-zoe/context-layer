@@ -32,9 +32,9 @@ status: locked
 
 ## Origin story
 
-Sofie opened a six-court club outside Antwerp in 2020, just as padel took off, and it filled up. She used Playtomic from the first month and it worked. She always says that part out loud.
+Sofie opened a six-court club outside Antwerp in 2020, just as padel took off, and it filled up. She used Padelplein from the first month and it worked. She always says that part out loud.
 
-Three years later she wanted to start a members' league. To do that she needed to email her regular players. She couldn't. About 300 people had been coming to her club every week for years and all she had were their first names on a grid on the wall. Their email addresses were in Playtomic's system.
+Three years later she wanted to start a members' league. To do that she needed to email her regular players. She couldn't. About 300 people had been coming to her club every week for years and all she had were their first names on a grid on the wall. Their email addresses were in Padelplein's system.
 
 She sold the club in 2025 and built what she wished she'd had, with Tom, who had heard the story about forty times by then.
 
@@ -51,7 +51,7 @@ She sold the club in 2025 and built what she wished she'd had, with Tom, who had
 - **Would never say:** "passionate", "excited to share", "thrilled", "the future of", anything with three exclamation marks or one
 - **Tell:** she agrees with the other side first, then says her bit. It's why people believe her on calls.
 - **Sample of her real writing:**
-  > "Playtomic filled my courts for three years and I'd have struggled without it. Then I tried to start a members' league and found I couldn't email my own regulars. Both of those are true, which is what makes it a hard thing to talk about."
+  > "Padelplein filled my courts for three years and I'd have struggled without it. Then I tried to start a members' league and found I couldn't email my own regulars. Both of those are true, which is what makes it a hard thing to talk about."
 
 ## Change log
 

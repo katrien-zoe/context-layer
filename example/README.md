@@ -2,7 +2,7 @@
 
 The six templates from this repo, filled in for a made-up company. Plus three things written from them, each shown twice: once without the context, once with.
 
-**Deuce is made up.** A small Belgian company selling booking software to padel clubs. Its main competitor is a marketplace that fills empty courts but keeps the customer details. Invented so this example can be specific without putting words in a real company's mouth.
+**Deuce is made up.** A small Belgian company selling booking software to padel clubs. Its main competitor is a marketplace that fills empty courts but keeps the customer details. The competitors, Padelplein and Rackethall, are made up too, and so are their prices and weaknesses. All invented so this example can be specific without putting words in a real company's mouth.
 
 ## Start here
 

@@ -12,8 +12,8 @@ refresh_cadence: quarterly
 
 | Competitor | Type | Positioning in one line | Threat | Last checked |
 |---|---|---|---|---|
-| Playtomic | direct | Find and book padel anywhere | high | 2026-05 |
-| Matchi | direct | Booking platform for racket sports | medium | 2026-04 |
+| Padelplein | direct | Find and book padel anywhere | high | 2026-05 |
+| Rackethall | direct | Booking platform for racket sports | medium | 2026-04 |
 | Phone + wall grid | status quo | Free, and Marc has always done it | medium | 2026-06 |
 | Generic booking tools | indirect | Book anything, from yoga to padel | low | 2026-02 |
 
@@ -21,35 +21,35 @@ refresh_cadence: quarterly
 
 ## Profiles
 
-### Playtomic
+### Padelplein
 
 | | |
 |---|---|
-| **Website** | playtomic.io |
+| **Website** | padelplein.example |
 | **What they do** | Marketplace and booking platform. Players find courts, clubs get filled. |
 | **Target customer** | Both sides. Players first, clubs as supply. |
 | **Lead message** | Find and book padel anywhere |
 | **Pricing** | Commission on sourced bookings, 8 to 15%. Raised to 15% in Spain, May 2026. |
 | **Strengths** | Huge number of players. It really does fill empty courts. Good app. For a brand new club it's hard to beat. |
-| **Weaknesses** | The player's account is with Playtomic, not the club. The club gets no email list and no way to export the data. The more the club grows, the more commission it pays. |
+| **Weaknesses** | The player's account is with Padelplein, not the club. The club gets no email list and no way to export the data. The more the club grows, the more commission it pays. |
 | **How we win** | Not on features. On what the club gives up. Ask an owner whether their regulars could name the club or the app. Works on clubs over 18 months old. Doesn't work on new empty clubs, and we should say so. |
 
-*Source: playtomic.io pricing and club pages, Spanish commission change confirmed via two customer conversations, 2026-05*
+*Source: padelplein.example pricing and club pages, Spanish commission change confirmed via two customer conversations, 2026-05*
 
-### Matchi
+### Rackethall
 
 | | |
 |---|---|
-| **Website** | matchi.se |
-| **What they do** | Booking platform for racket sports, strong in Scandinavia |
+| **Website** | rackethall.example |
+| **What they do** | Booking platform for racket sports, strong in Germany |
 | **Target customer** | Tennis and padel clubs, mid-size and up |
 | **Lead message** | Booking platform for racket sports |
 | **Pricing** | Subscription plus transaction fee |
-| **Strengths** | Mature product, multi-sport, established in Nordics |
+| **Strengths** | Mature product, multi-sport, established in Germany |
 | **Weaknesses** | Built for tennis first. Padel formats like americanos and fixed doubles were added later and it shows. Barely present in Benelux. |
 | **How we win** | We only do padel. Bring up social play formats on a call and the difference is obvious in a minute. |
 
-*Source: matchi.se, accessed 2026-04*
+*Source: rackethall.example, accessed 2026-04*
 
 ### Phone + wall grid
 
@@ -86,5 +86,5 @@ refresh_cadence: quarterly
 
 | Date | Competitor | What changed |
 |---|---|---|
-| 2026-05-11 | Playtomic | Raised commission to 15% in Spain. Two Benelux owners already asked us about it. |
-| 2026-04-08 | Matchi | Launched a padel-specific pricing module. Gap narrowing. |
+| 2026-05-11 | Padelplein | Raised commission to 15% in Spain. Two Benelux owners already asked us about it. |
+| 2026-04-08 | Rackethall | Launched a padel-specific pricing module. Gap narrowing. |

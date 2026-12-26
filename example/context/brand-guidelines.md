@@ -35,7 +35,7 @@ typography:
 
 **Our brand values**
 - **We're on the owner's side.** Before we build something, we ask whether it makes the club stronger or just makes them need us more.
-- **Say the awkward thing, kindly.** Sometimes the honest answer is "you're too small for us" or "stay with Playtomic another year".
+- **Say the awkward thing, kindly.** Sometimes the honest answer is "you're too small for us" or "stay with Padelplein another year".
 - **Don't be too serious about the sport.** It's a game people play badly on Wednesday nights. That's part of why we like it.
 
 **Our team values**
@@ -162,7 +162,7 @@ That means:
 
 **Especially avoid:** "revolutionise", "seamless", "elevate your club", "the future of padel", "game changer", "effortless booking", "the complete platform".
 
-> If Playtomic could put it on their homepage, it isn't ours.
+> If Padelplein could put it on their homepage, it isn't ours.
 
 ## Pre-publish checklist
 

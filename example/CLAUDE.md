@@ -1,6 +1,6 @@
 # Deuce marketing OS
 
-<!-- Fictional company. Used to show what a filled context layer looks like. -->
+<!-- Fictional company, fictional competitors. Used to show what a filled context layer looks like. -->
 
 ## Who I am
 
@@ -26,7 +26,7 @@ The alternative is a marketplace that handles your bookings and quietly becomes 
 
 Your club, your members, your data.
 
-Playtomic fills your empty courts and takes the relationship with the player who booked it. We fill them and leave the member yours.
+Padelplein fills your empty courts and takes the relationship with the player who booked it. We fill them and leave the member yours.
 
 ## Key differentiators
 
@@ -43,7 +43,7 @@ Playtomic fills your empty courts and takes the relationship with the player who
 
 ## Competitors to track
 
-- **Direct:** Playtomic, Matchi
+- **Direct:** Padelplein, Rackethall
 - **Indirect / status quo:** WhatsApp, a phone, and a laminated grid on the wall
 
 → Full analysis: `context/competitors.md`
@@ -71,5 +71,5 @@ Playtomic fills your empty courts and takes the relationship with the player who
 | Date | What changed | Where |
 |---|---|---|
 | 2026-06-20 | Added anti-ICP. We keep chasing two-court clubs and losing money on them. | business-context.md |
-| 2026-05-11 | Playtomic raised commission to 15% in Spain. Watch for Benelux. | competitors.md |
+| 2026-05-11 | Padelplein raised commission to 15% in Spain. Watch for Benelux. | competitors.md |
 | 2026-03-02 | First fill of the whole layer | all |

@@ -115,7 +115,7 @@ The four-layer architecture (context, skills, orchestration, integrations) and t
 
 ## Using this
 
-No licence yet. Shared as-is. Take what's useful, change what doesn't fit, and credit is appreciated but not required.
+Shared under the [MIT licence](LICENSE). Take what's useful and change what doesn't fit. If you republish the files, keep the licence text with them. Any other credit is appreciated but not required.
 
 If you fill it in for your own company and something in the structure turns out to be wrong, tell me. That's the useful feedback.
 

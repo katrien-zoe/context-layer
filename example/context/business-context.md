@@ -20,7 +20,7 @@ status: locked
 
 ## What we do
 
-Most padel clubs take bookings through a marketplace like Playtomic. It sends them players, which genuinely helps. But the player signs up with the marketplace, not the club. So the club gets the booking and the marketplace gets the customer details.
+Most padel clubs take bookings through a marketplace like Padelplein. It sends them players, which genuinely helps. But the player signs up with the marketplace, not the club. So the club gets the booking and the marketplace gets the customer details.
 
 Deuce is the other option. Members book on the club's own app, and the club keeps the list of who they are.
 
@@ -45,7 +45,7 @@ Deuce is the other option. Members book on the club's own app, and the club keep
 - **One or two courts.** A phone and a wall grid genuinely works at that size. We chased eleven of these in Q1, closed four, and three churned inside five months. Stop.
 - **Chains over 8 locations.** They want multi-site reporting and API access we don't have yet. We'd win the pilot and lose the rollout.
 - **Tennis clubs.** Similar on the surface, different underneath: membership-driven rather than booking-driven, older members, slower to move. Different product.
-- **Clubs that get most of their bookings from the marketplace.** If 60% of their business comes from Playtomic players who aren't members, leaving would cost them more than they'd save. We should tell them so.
+- **Clubs that get most of their bookings from the marketplace.** If 60% of their business comes from Padelplein players who aren't members, leaving would cost them more than they'd save. We should tell them so.
 
 ## How we're positioned
 
@@ -53,7 +53,7 @@ Your club, your members, your data.
 
 Marketplaces fix a real problem: empty courts. They fix it by sitting between the club and the player. That's a good trade for a new club with nobody in it. It's a worse trade once the club is busy.
 
-**What we're really up against:** for small clubs, a phone and a paper grid on the wall. For everyone else, Playtomic. Playtomic is the real fight.
+**What we're really up against:** for small clubs, a phone and a paper grid on the wall. For everyone else, Padelplein. Padelplein is the real fight.
 
 ## Key differentiators
 
@@ -82,7 +82,7 @@ Marketplaces fix a real problem: empty courts. They fix it by sitting between th
 |---|---|---|---|
 | No-shows ≈ 11% of bookable revenue | verified | booking data across 34 clubs | 2026-05 |
 | Owners regret marketplace dependency | inferred | recurring theme in 20+ sales calls | 2026-06 |
-| Playtomic commission 8 to 15% | verified | published rates, Spain and Benelux | 2026-05 |
+| Padelplein commission 8 to 15% | verified | published rates, Spain and Benelux | 2026-05 |
 | Two-court clubs churn | verified | our own Q1 cohort, 3 of 4 gone | 2026-06 |
 
 ## Change log
